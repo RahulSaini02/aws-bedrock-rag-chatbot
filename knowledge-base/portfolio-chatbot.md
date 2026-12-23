@@ -171,7 +171,7 @@ Before we write any code, we need to set up the foundation: a working knowledge 
 
 Optional: Set up a crawler with URLs like:
 
-- https://www.rahulsaini.click/
+- https://rahulsaini-portfolio-sandy.vercel.app/
 - https://github.com/RahulSaini02?tab=repositories
 - https://www.linkedin.com/in/sainir02/
 

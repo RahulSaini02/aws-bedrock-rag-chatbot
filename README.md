@@ -90,7 +90,7 @@ Push to GitHub → Connect to Vercel → Deploy
 
 ## ✅ Results
 
-- Hosted on: https://rahulsaini.click
+- Write-up: https://rahulsaini-portfolio-sandy.vercel.app/projects/how-i-built-an-ai-powered-portfolio-chatbot-using-bedrock-next-js-and-tailwind
 - Floating AI chatbot on every page
 - Serves content from personal files and markdown
 - Beautifully responsive UI
@@ -120,4 +120,4 @@ Push to GitHub → Connect to Vercel → Deploy
 
 ## 📣 Blog Post
 
-📝 [How I Built an AI-Powered Portfolio Chatbot](https://rahulsaini.click/projects/how-i-built-an-ai-powered-portfolio-chatbot-using-bedrock-next-js-and-tailwind)
+📝 [How I Built an AI-Powered Portfolio Chatbot](https://rahulsaini-portfolio-sandy.vercel.app/projects/how-i-built-an-ai-powered-portfolio-chatbot-using-bedrock-next-js-and-tailwind)

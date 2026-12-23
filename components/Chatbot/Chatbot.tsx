@@ -40,7 +40,7 @@ export default function Chatbot () {
       {
         role: "assistant",
         content:
-          "⚠️ My knowledge base is currently turned off to reduce cloud usage costs.\n\nYou can still ask me predefined questions about my skills, experience, and projects — or check out my full portfolio at [rahulsaini.click](https://rahulsaini.click)!",
+          "⚠️ My knowledge base is currently turned off to reduce cloud usage costs.\n\nYou can still ask me predefined questions about my skills, experience, and projects — or check out my full portfolio at [rahulsaini-portfolio-sandy.vercel.app](https://rahulsaini-portfolio-sandy.vercel.app/)!",
       },
     ] );
     setIsLoading( false );

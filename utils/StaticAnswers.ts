@@ -26,7 +26,7 @@ export const staticAnswers: Record<string, string> = {
   // 📬 Contact
   "How can I contact you?": "You can email me at **rahulsaini.r02@gmail.com** or connect with me on [LinkedIn](https://www.linkedin.com/in/sainir02). You’ll also find my resume and GitHub on this site.",
   
-  "Can I see your resume?": "Of course! You can download my resume directly from this [link](https://rahulsaini.click/rahul-saini-resume.pdf) or find it under the contact section on the site.",
+  "Can I see your resume?": "Of course! You can download my resume directly from this [link](https://drive.google.com/file/d/1OsK__tLsCQ-1dnntCb0-pq2GfdVz0Er9/view?usp=sharing) or find it under the contact section on the site.",
 
   "Where can I find your GitHub projects?": "My GitHub is [github.com/RahulSaini02](https://github.com/RahulSaini02), where I share data engineering pipelines, MLOps setups, and AI integrations.",
 };
